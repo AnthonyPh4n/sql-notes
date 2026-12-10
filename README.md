@@ -6,7 +6,8 @@ Mỗi bài gồm: cú pháp, ví dụ trên database `dvdrental`, các bẫy hay
 
 ## 🎯 Bắt đầu từ đây
 
-- [Cheat sheet giải bài tập SQL](cheat-sheet.md): tóm tắt mọi thứ cần nhớ khi làm bài
+- [📗 Cẩm nang SQL bằng ví dụ](cam-nang.md): mỗi lệnh một ví dụ, có bảng dữ liệu và kết quả chạy thật
+- [🎯 Cheat sheet giải bài tập SQL](cheat-sheet.md): tóm tắt mọi thứ cần nhớ khi làm bài
 - [Bài tập đã làm](exercises/bai-tap-da-lam.md)
 
 ## 📚 Mục lục
@@ -71,9 +72,19 @@ Mỗi bài gồm: cú pháp, ví dụ trên database `dvdrental`, các bẫy hay
 - [DROP (xóa cột)](05-databases-and-tables/09-drop.md)
 - [CHECK Constraint](05-databases-and-tables/10-check-constraint.md)
 
-### 6. Conditional Expressions
+### 6. Conditional Expressions and Procedures
 
 - [CASE](06-conditional-expressions/01-case.md)
+- [Challenge: CASE](06-conditional-expressions/02-case-challenge.md)
+- [COALESCE](06-conditional-expressions/03-coalesce.md)
+- [CAST](06-conditional-expressions/04-cast.md)
+- [NULLIF](06-conditional-expressions/05-nullif.md)
+- [Views](06-conditional-expressions/06-views.md)
+- [Import và Export dữ liệu](06-conditional-expressions/07-import-export.md)
+
+### 7. PostgreSQL với Python
+
+- [PostgreSQL với Python (psycopg2)](07-python/01-psycopg2.md)
 
 ## 🛠️ Môi trường
 
@@ -87,6 +98,6 @@ Mỗi bài gồm: cú pháp, ví dụ trên database `dvdrental`, các bẫy hay
 - [x] JOINs, UNION
 - [x] Timestamps, math/string functions, subquery, self-join
 - [x] Data types, PK/FK, constraints, CREATE / INSERT / UPDATE / DELETE / ALTER / DROP, CHECK
-- [x] CASE
-- [ ] COALESCE, CAST, NULLIF, Views
+- [x] CASE, COALESCE, CAST, NULLIF, Views, Import / Export
+- [x] PostgreSQL với Python (psycopg2)
 - [ ] Window functions, CTE
