@@ -413,6 +413,10 @@ HAVING COUNT(*) >= 2;         -- rồi lọc từng KHÁCH
 
 ## 3. Ghép bảng
 
+![Sơ đồ Venn các loại JOIN](assets/join-types.svg)
+
+*A = `khach_hang`, B = `don_hang`. Phần tô màu là những rows được trả về. Dòng "→" là kết quả với dữ liệu mẫu ở mục 0.*
+
 ### AS: đặt tên thay thế (alias)
 
 **Dùng để:** đặt tên dễ hiểu cho cột tính toán, hoặc đặt tên ngắn cho bảng.

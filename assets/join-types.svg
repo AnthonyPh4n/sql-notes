@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Sơ đồ Venn các loại JOIN</title>
+<rect width="960" height="520" fill="#F7F6F2"/>
+<g>
+<rect x="8" y="18" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="120.0" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">INNER JOIN</text>
+<path d="M 120.0,72.53 A 48 48 0 0 1 120.0,147.47 A 48 48 0 0 1 120.0,72.53 Z" fill="#1D9E75"/>
+<circle cx="90.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="150.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="64.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="176.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="120.0" y="194" text-anchor="middle" font-size="13" fill="#2C2C2A">Chỉ phần khớp ở cả 2 bảng</text>
+<text x="120.0" y="220" text-anchor="middle" font-size="12" fill="#5F5E5A">→ An, Bình, Chi</text>
+</g>
+<g>
+<rect x="248" y="18" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="360.0" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">LEFT JOIN</text>
+<path d="M 360.0,72.53 A 48 48 0 1 0 360.0,147.47 A 48 48 0 0 1 360.0,72.53 Z" fill="#8ED3B8"/>
+<path d="M 360.0,72.53 A 48 48 0 0 1 360.0,147.47 A 48 48 0 0 1 360.0,72.53 Z" fill="#1D9E75"/>
+<circle cx="330.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="390.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="304.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="416.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="360.0" y="194" text-anchor="middle" font-size="13" fill="#2C2C2A">Toàn bộ A + phần khớp từ B</text>
+<text x="360.0" y="220" text-anchor="middle" font-size="12" fill="#5F5E5A">→ An, Bình, Chi, Dũng, Anh</text>
+</g>
+<g>
+<rect x="488" y="18" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="600.0" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">LEFT JOIN + B IS NULL</text>
+<path d="M 600.0,72.53 A 48 48 0 1 0 600.0,147.47 A 48 48 0 0 1 600.0,72.53 Z" fill="#8ED3B8"/>
+<circle cx="570.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="630.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="544.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="656.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="600.0" y="194" text-anchor="middle" font-size="13" fill="#2C2C2A">Có ở A, không có ở B</text>
+<text x="600.0" y="220" text-anchor="middle" font-size="12" fill="#5F5E5A">→ Dũng, Anh (chưa mua)</text>
+</g>
+<g>
+<rect x="728" y="18" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="840.0" y="46" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">RIGHT JOIN</text>
+<path d="M 840.0,72.53 A 48 48 0 1 1 840.0,147.47 A 48 48 0 0 0 840.0,72.53 Z" fill="#8ED3B8"/>
+<path d="M 840.0,72.53 A 48 48 0 0 1 840.0,147.47 A 48 48 0 0 1 840.0,72.53 Z" fill="#1D9E75"/>
+<circle cx="810.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="870.0" cy="110" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="784.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="896.0" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="840.0" y="194" text-anchor="middle" font-size="13" fill="#2C2C2A">Toàn bộ B + phần khớp từ A</text>
+<text x="840.0" y="220" text-anchor="middle" font-size="12" fill="#5F5E5A">→ Đơn 101–105 + đơn 106</text>
+</g>
+<g>
+<rect x="8" y="273" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="120.0" y="301" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">RIGHT JOIN + A IS NULL</text>
+<path d="M 120.0,327.53 A 48 48 0 1 1 120.0,402.47 A 48 48 0 0 0 120.0,327.53 Z" fill="#8ED3B8"/>
+<circle cx="90.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="150.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="64.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="176.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="120.0" y="449" text-anchor="middle" font-size="13" fill="#2C2C2A">Có ở B, không có ở A</text>
+<text x="120.0" y="475" text-anchor="middle" font-size="12" fill="#5F5E5A">→ Đơn 106 (khách 9)</text>
+</g>
+<g>
+<rect x="248" y="273" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="360.0" y="301" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">FULL OUTER JOIN</text>
+<path d="M 360.0,327.53 A 48 48 0 1 0 360.0,402.47 A 48 48 0 0 1 360.0,327.53 Z" fill="#8ED3B8"/>
+<path d="M 360.0,327.53 A 48 48 0 1 1 360.0,402.47 A 48 48 0 0 0 360.0,327.53 Z" fill="#8ED3B8"/>
+<path d="M 360.0,327.53 A 48 48 0 0 1 360.0,402.47 A 48 48 0 0 1 360.0,327.53 Z" fill="#1D9E75"/>
+<circle cx="330.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="390.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="304.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="416.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="360.0" y="449" text-anchor="middle" font-size="13" fill="#2C2C2A">Tất cả từ cả 2 bảng</text>
+<text x="360.0" y="475" text-anchor="middle" font-size="12" fill="#5F5E5A">→ Mọi khách + mọi đơn</text>
+</g>
+<g>
+<rect x="488" y="273" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7" stroke-width="1"/>
+<text x="600.0" y="301" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">FULL JOIN + IS NULL</text>
+<path d="M 600.0,327.53 A 48 48 0 1 0 600.0,402.47 A 48 48 0 0 1 600.0,327.53 Z" fill="#8ED3B8"/>
+<path d="M 600.0,327.53 A 48 48 0 1 1 600.0,402.47 A 48 48 0 0 0 600.0,327.53 Z" fill="#8ED3B8"/>
+<circle cx="570.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<circle cx="630.0" cy="365" r="48" fill="none" stroke="#444441" stroke-width="1.5"/>
+<text x="544.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">A</text>
+<text x="656.0" y="371" text-anchor="middle" font-size="16" font-weight="bold" fill="#2C2C2A">B</text>
+<text x="600.0" y="449" text-anchor="middle" font-size="13" fill="#2C2C2A">Chỉ phần không khớp</text>
+<text x="600.0" y="475" text-anchor="middle" font-size="12" fill="#5F5E5A">→ Dũng, Anh, đơn 106</text>
+</g>
+<rect x="728" y="273" width="224" height="234" rx="12" fill="#FFFFFF" stroke="#D3D1C7"/>
+<text x="744" y="305" font-size="16" font-weight="bold" fill="#2C2C2A">Chú thích</text>
+<text x="744" y="333" font-size="13" font-weight="normal" fill="#2C2C2A">A = khach_hang (sau FROM)</text>
+<text x="744" y="358" font-size="13" font-weight="normal" fill="#2C2C2A">B = don_hang (sau JOIN)</text>
+<rect x="744" y="393" width="14" height="14" rx="3" fill="#1D9E75"/>
+<text x="764" y="405" font-size="13" fill="#2C2C2A">Tô màu = rows trả về</text>
+<text x="744" y="452" font-size="12" font-weight="normal" fill="#5F5E5A">Dũng, Anh: chưa mua gì</text>
+<text x="744" y="476" font-size="12" font-weight="normal" fill="#5F5E5A">Đơn 106: khách 9 không có</text>
+</svg>
