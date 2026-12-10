@@ -68,9 +68,7 @@ FROM test;
 
 ## 4. Ví dụ trên dvdrental
 
-**(a) Phân hạng khách hàng (general CASE)**
-
-Khách có ID càng nhỏ thì càng là khách lâu năm (vì ID là SERIAL).
+**(a) Phân hạng khách hàng (general CASE)**<br>Khách có ID càng nhỏ thì càng là khách lâu năm (vì ID là SERIAL).
 
 ```sql
 SELECT customer_id,
@@ -85,9 +83,7 @@ FROM customer;
 - Giữa các `WHEN` **không có dấu phẩy**.
 - Giá trị trả về có thể là chuỗi hoặc số.
 
-**(b) Kết quả bốc thăm (CASE expression)**
-
-Khách số 2 thắng giải nhất, khách số 5 giải nhì, còn lại không trúng.
+**(b) Kết quả bốc thăm (CASE expression)**<br>Khách số 2 thắng giải nhất, khách số 5 giải nhì, còn lại không trúng.
 
 ```sql
 SELECT customer_id,
@@ -125,11 +121,11 @@ FROM film;
 
 (Kết quả 323 và 336 lấy theo dữ liệu dvdrental chuẩn. Giảng viên chỉ nói con số 341.)
 
+---
+
 ## 5. ⚠️ Bẫy và bổ sung (giảng viên chưa nói)
 
-**(a) CASE dừng ở WHEN ĐẦU TIÊN đúng, nên thứ tự các WHEN rất quan trọng**
-
-Trong ví dụ (a), `customer_id = 100` thỏa cả `<= 100` lẫn `BETWEEN 100 AND 200`. Vì WHEN đầu tiên đúng trước, nên khách 100 là **Premium**.
+**(a) CASE dừng ở WHEN ĐẦU TIÊN đúng, nên thứ tự các WHEN rất quan trọng**<br>Trong ví dụ (a), `customer_id = 100` thỏa cả `<= 100` lẫn `BETWEEN 100 AND 200`. Vì WHEN đầu tiên đúng trước, nên khách 100 là **Premium**.
 
 ```sql
 -- ❌ Sai thứ tự: khách 50 thỏa ngay điều kiện đầu, nên thành 'Plus' hết
@@ -177,7 +173,7 @@ UPDATE Salary SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END;
 
 **(f) Liên hệ với Data Engineering**
 
-- **Gắn nhãn (bucketing)** trong dbt: chia nhiệt độ thành `'cold' / 'mild' / 'hot'`, chia AQI thành `'Tốt' / 'Trung bình' / 'Kém'`.
+- **Gắn nhãn (bucketing)** trong dbt: chia nhiệt độ thành `'cold' / 'mild' / 'hot'`, chia AQI thành `'Tốt' / 'Trung bình' / 'Kém'`. 👉 Project 1 chắc chắn sẽ dùng.
 - **Chuẩn hóa dữ liệu bẩn:** `CASE WHEN status IN ('Y', 'yes', '1') THEN TRUE ELSE FALSE END`.
 - **Pivot (xoay bảng)** bằng `SUM(CASE ...)` như ví dụ (c).
 
@@ -190,7 +186,7 @@ UPDATE Salary SET sex = CASE sex WHEN 'm' THEN 'f' ELSE 'm' END;
 | 1393. Capital Gain/Loss | `SUM(CASE WHEN operation = 'Buy' THEN -price ELSE price END)` |
 | 1934. Confirmation Rate | `AVG(CASE WHEN action = 'confirmed' THEN 1 ELSE 0 END)` để tính tỷ lệ |
 
-> 💡 **Mẹo:** `AVG(CASE WHEN điều_kiện THEN 1 ELSE 0 END)` cho ra **tỷ lệ** số rows thỏa điều kiện. Dạng này rất hay gặp khi phỏng vấn.
+> 💡 **Mẹo:** `AVG(CASE WHEN điều_kiện THEN 1 ELSE 0 END)` cho ra **tỷ lệ phần trăm** số rows thỏa điều kiện. Dạng này rất hay gặp khi phỏng vấn.
 
 > 💡 **Câu hỏi phỏng vấn:** "General CASE khác CASE expression thế nào?", "Nhiều WHEN cùng đúng thì CASE trả về gì?", "Làm sao đếm nhiều nhóm và trình bày mỗi nhóm một cột (pivot)?", "CASE không có ELSE thì trả về gì?"
 

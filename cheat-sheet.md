@@ -1,6 +1,6 @@
 # 🎯 Cheat sheet giải bài tập SQL
 
-Tóm tắt những gì cần nhớ để giải challenge, tính đến bài **CASE** (database `dvdrental`, `learning` và pgexercises). Chi tiết từng bài xem trong các thư mục của repo.
+Tóm tắt những gì cần nhớ để giải challenge, tính đến bài **PostgreSQL với Python** (hết khóa SQL Bootcamp) (database `dvdrental`, `learning` và pgexercises). Chi tiết từng bài xem trong các thư mục của repo.
 
 ## Mục lục
 
@@ -60,6 +60,10 @@ Tóm tắt những gì cần nhớ để giải challenge, tính đến bài **C
 | Gắn nhãn theo điều kiện (hạng, nhóm, mức) | `CASE WHEN ... THEN ... ELSE ... END` |
 | Đếm nhiều nhóm, mỗi nhóm một cột (pivot) | `SUM(CASE WHEN ... THEN 1 ELSE 0 END)` |
 | Tỷ lệ rows thỏa điều kiện | `AVG(CASE WHEN ... THEN 1 ELSE 0 END)` |
+| Ô trống thì thay bằng 0 / giá trị mặc định | `COALESCE(col, 0)` |
+| Tránh lỗi chia cho 0 | `a / NULLIF(b, 0)` |
+| Đổi kiểu dữ liệu | `CAST(col AS kieu)` hoặc `col::kieu` |
+| Query hay dùng, muốn gọi lại như một bảng | `CREATE VIEW ten AS SELECT ...` |
 
 ## 3. Khung query và thứ tự thực thi
 
@@ -570,6 +574,6 @@ ORDER BY 1;
 - [x] JOIN, UNION
 - [x] Timestamps, math, string functions, subquery, self-join
 - [x] Data types, PK / FK, constraints, CREATE, INSERT, UPDATE, DELETE, ALTER, DROP, CHECK
-- [x] CASE
-- [ ] `COALESCE`, `CAST`, `NULLIF`, Views
+- [x] CASE, `COALESCE`, `CAST`, `NULLIF`, Views, Import / Export
+- [x] PostgreSQL với Python (psycopg2)
 - [ ] Window functions, CTE (`WITH`)
